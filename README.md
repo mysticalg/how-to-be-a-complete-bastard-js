@@ -59,3 +59,5 @@ Run `npm test`. See [recovery status](docs/recovery-status.md) for provenance an
 Original artwork, text and music retain their original ownership. This project does not claim ownership of the original game.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
