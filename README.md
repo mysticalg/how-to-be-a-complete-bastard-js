@@ -57,3 +57,5 @@ The original archive, snapshot, full RAM, research simulator, private traces and
 Run `npm test`. See [recovery status](docs/recovery-status.md) for provenance and limitations.
 
 Original artwork, text and music retain their original ownership. This project does not claim ownership of the original game.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
